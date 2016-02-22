@@ -1,4 +1,5 @@
 CentOS中禁用nouveau驱动
+
 1. 在配置文件中禁用nouveau
 	vi /etc/modprobe.d/blacklist.conf 添加：blacklist nouveau
     CentOS 7:
