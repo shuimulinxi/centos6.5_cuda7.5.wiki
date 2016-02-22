@@ -1,5 +1,7 @@
 CentOS中禁用nouveau驱动
 
+sudo yum install kernel-devel-$(uname -r) kernel-headers-$(uname -r)
+
 1. 在配置文件中禁用nouveau
 	vi /etc/modprobe.d/blacklist.conf 添加：blacklist nouveau
     CentOS 7:
